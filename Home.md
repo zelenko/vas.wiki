@@ -7,3 +7,4 @@ Here are some frameworks for creating mobile responsive apps.
 * https://startbootstrap.com/template-categories/admin-dashboard/
 * http://getbootstrap.com/docs/4.0/examples/
 * http://vas.linkpc.net/light
+* img2img.exe
